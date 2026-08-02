@@ -66,7 +66,7 @@ export const PERSONAL_INFO = {
   cvDriveUrl:
     "https://drive.google.com/file/d/1XyAe_JhPCTP2fFQWi75LW-xoxbm_E-kY/view",
   photoUrl:
-    "https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/pghubxpmomrgtatrvxgv",
+    "https://i.postimg.cc/L8g1dtpy/20260511-165015(1).jpg",
   university: "North East University Bangladesh, Sylhet",
   degree: "B.Sc. in Computer Science and Engineering",
   gradYear: "Dec 2026",
